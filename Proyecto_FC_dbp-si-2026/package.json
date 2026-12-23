@@ -1,0 +1,13 @@
+{
+  "name": "portocinex",
+  "version": "1.0.0",
+  "description": "PortoCinex: front-end estático + API REST con Node.js y Express",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
