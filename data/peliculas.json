@@ -1,0 +1,404 @@
+[
+  {
+    "id": 1,
+    "titulo": "Avengers Doomsday",
+    "imagen": "img/doom.jpg",
+    "genero": "Acción, ciencia ficción",
+    "duracion": "165 min",
+    "clasificacion": "M",
+    "sinopsis": "Héroes icónicos de tres universos diferentes se encuentran en un curso de colisión mortal y enfrentan una amenaza existencial como nunca antes han visto",
+    "funciones": [
+      {
+        "dia": "Lunes",
+        "hora": "15:00",
+        "sala": "Sala 1",
+        "formato": "2D",
+        "idioma": "Doblada"
+      },
+      {
+        "dia": "Lunes",
+        "hora": "18:30",
+        "sala": "Sala 1",
+        "formato": "2D",
+        "idioma": "Subtitulada"
+      },
+      {
+        "dia": "Martes",
+        "hora": "16:00",
+        "sala": "Sala 2",
+        "formato": "3D",
+        "idioma": "Doblada"
+      },
+      {
+        "dia": "Miércoles",
+        "hora": "19:00",
+        "sala": "Sala 1",
+        "formato": "2D",
+        "idioma": "Subtitulada"
+      },
+      {
+        "dia": "Jueves",
+        "hora": "17:00",
+        "sala": "Sala 3",
+        "formato": "2D",
+        "idioma": "Doblada"
+      },
+      {
+        "dia": "Viernes",
+        "hora": "20:00",
+        "sala": "Sala 2",
+        "formato": "3D",
+        "idioma": "Subtitulada"
+      },
+      {
+        "dia": "Sábado",
+        "hora": "14:00",
+        "sala": "Sala 1",
+        "formato": "2D",
+        "idioma": "Doblada"
+      },
+      {
+        "dia": "Domingo",
+        "hora": "16:30",
+        "sala": "Sala 3",
+        "formato": "2D",
+        "idioma": "Doblada"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "titulo": "Spiderman Brand New Day",
+    "imagen": "img/spiderman.jpg",
+    "genero": "Acción, aventura, ciencia ficción",
+    "duracion": "145 min",
+    "clasificacion": "B",
+    "sinopsis": "Cuatro años después del hechizo del Doctor Strange que hizo que todo el mundo olvidara quién es Peter Parker, un solitario Peter vive aislado en Nueva York como un Spider-Man de ámbito urbano y a tiempo completo. Mientras intenta reconstruir su vida desde cero sin apoyo tecnológico ni amigos, sus propios poderes sufren una extraña evolución biológica (con cambios en su ADN), lo que lo lleva a investigar una serie de ataques vinculados al DODC y a lidiar con nuevos retos personales y enemigos",
+    "funciones": [
+      {
+        "dia": "Lunes",
+        "hora": "15:00",
+        "sala": "Sala 1",
+        "formato": "2D",
+        "idioma": "Doblada"
+      },
+      {
+        "dia": "Lunes",
+        "hora": "18:30",
+        "sala": "Sala 1",
+        "formato": "2D",
+        "idioma": "Subtitulada"
+      },
+      {
+        "dia": "Martes",
+        "hora": "16:00",
+        "sala": "Sala 2",
+        "formato": "3D",
+        "idioma": "Doblada"
+      },
+      {
+        "dia": "Miércoles",
+        "hora": "19:00",
+        "sala": "Sala 1",
+        "formato": "2D",
+        "idioma": "Subtitulada"
+      },
+      {
+        "dia": "Jueves",
+        "hora": "17:00",
+        "sala": "Sala 3",
+        "formato": "2D",
+        "idioma": "Doblada"
+      },
+      {
+        "dia": "Viernes",
+        "hora": "20:00",
+        "sala": "Sala 2",
+        "formato": "3D",
+        "idioma": "Subtitulada"
+      },
+      {
+        "dia": "Sábado",
+        "hora": "14:00",
+        "sala": "Sala 1",
+        "formato": "2D",
+        "idioma": "Doblada"
+      },
+      {
+        "dia": "Domingo",
+        "hora": "16:30",
+        "sala": "Sala 3",
+        "formato": "2D",
+        "idioma": "Doblada"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "titulo": "Obsession",
+    "imagen": "img/obssesion_2.jpg",
+    "genero": "Terror, thriller psicológico y romance",
+    "duracion": "108 min",
+    "clasificacion": "R",
+    "sinopsis": "El anhelo romántico desesperado de un joven llamado Bear por su amor platónico de toda la vida, Niki, lo lleva a pedir un deseo que desencadena un siniestro hechizo. Lo que empieza como una fantasía inofensiva se transforma en una perturbadora pesadilla cuando Niki se vuelve irracionalmente obsesiva y se convierte en su sombra.",
+    "funciones": [
+      {
+        "dia": "Lunes",
+        "hora": "15:00",
+        "sala": "Sala 1",
+        "formato": "2D",
+        "idioma": "Doblada"
+      },
+      {
+        "dia": "Lunes",
+        "hora": "18:30",
+        "sala": "Sala 1",
+        "formato": "2D",
+        "idioma": "Subtitulada"
+      },
+      {
+        "dia": "Martes",
+        "hora": "16:00",
+        "sala": "Sala 2",
+        "formato": "3D",
+        "idioma": "Doblada"
+      },
+      {
+        "dia": "Miércoles",
+        "hora": "19:00",
+        "sala": "Sala 1",
+        "formato": "2D",
+        "idioma": "Subtitulada"
+      },
+      {
+        "dia": "Jueves",
+        "hora": "17:00",
+        "sala": "Sala 3",
+        "formato": "2D",
+        "idioma": "Doblada"
+      },
+      {
+        "dia": "Viernes",
+        "hora": "20:00",
+        "sala": "Sala 2",
+        "formato": "3D",
+        "idioma": "Subtitulada"
+      },
+      {
+        "dia": "Sábado",
+        "hora": "14:00",
+        "sala": "Sala 1",
+        "formato": "2D",
+        "idioma": "Doblada"
+      },
+      {
+        "dia": "Domingo",
+        "hora": "16:30",
+        "sala": "Sala 3",
+        "formato": "2D",
+        "idioma": "Doblada"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "titulo": "Scream 7",
+    "imagen": "img/scream.jpeg",
+    "genero": "Terror, Misterio y Thriller",
+    "duracion": "114 min",
+    "clasificacion": "R",
+    "sinopsis": "Cuando un nuevo asesino conocido como Ghostface aparece en el tranquilo pueblo donde Sidney Prescott ha intentado rehacer su vida, sus peores temores se hacen realidad al convertirse su hija en el objetivo principal. Obligada a proteger a su familia y enfrentar los horrores de su pasado una vez más, Sidney debe luchar para detener esta nueva ola de sangre.",
+    "funciones": [
+      {
+        "dia": "Lunes",
+        "hora": "15:00",
+        "sala": "Sala 1",
+        "formato": "2D",
+        "idioma": "Doblada"
+      },
+      {
+        "dia": "Lunes",
+        "hora": "18:30",
+        "sala": "Sala 1",
+        "formato": "2D",
+        "idioma": "Subtitulada"
+      },
+      {
+        "dia": "Martes",
+        "hora": "16:00",
+        "sala": "Sala 2",
+        "formato": "3D",
+        "idioma": "Doblada"
+      },
+      {
+        "dia": "Miércoles",
+        "hora": "19:00",
+        "sala": "Sala 1",
+        "formato": "2D",
+        "idioma": "Subtitulada"
+      },
+      {
+        "dia": "Jueves",
+        "hora": "17:00",
+        "sala": "Sala 3",
+        "formato": "2D",
+        "idioma": "Doblada"
+      },
+      {
+        "dia": "Viernes",
+        "hora": "20:00",
+        "sala": "Sala 2",
+        "formato": "3D",
+        "idioma": "Subtitulada"
+      },
+      {
+        "dia": "Sábado",
+        "hora": "14:00",
+        "sala": "Sala 1",
+        "formato": "2D",
+        "idioma": "Doblada"
+      },
+      {
+        "dia": "Domingo",
+        "hora": "16:30",
+        "sala": "Sala 3",
+        "formato": "2D",
+        "idioma": "Doblada"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "titulo": "Miraculous",
+    "imagen": "img/miraculous.jpeg",
+    "genero": "Animación, aventura, fantasía, romance",
+    "duracion": "105 min",
+    "clasificacion": "G",
+    "sinopsis": "La historia sigue los orígenes de Marinette, una adolescente parisina común y corriente cuya vida da un giro absoluto al recibir joyas mágicas que la convierten en la superheroína Ladybug.",
+    "funciones": [
+      {
+        "dia": "Lunes",
+        "hora": "15:00",
+        "sala": "Sala 1",
+        "formato": "2D",
+        "idioma": "Doblada"
+      },
+      {
+        "dia": "Lunes",
+        "hora": "18:30",
+        "sala": "Sala 1",
+        "formato": "2D",
+        "idioma": "Subtitulada"
+      },
+      {
+        "dia": "Martes",
+        "hora": "16:00",
+        "sala": "Sala 2",
+        "formato": "3D",
+        "idioma": "Doblada"
+      },
+      {
+        "dia": "Miércoles",
+        "hora": "19:00",
+        "sala": "Sala 1",
+        "formato": "2D",
+        "idioma": "Subtitulada"
+      },
+      {
+        "dia": "Jueves",
+        "hora": "17:00",
+        "sala": "Sala 3",
+        "formato": "2D",
+        "idioma": "Doblada"
+      },
+      {
+        "dia": "Viernes",
+        "hora": "20:00",
+        "sala": "Sala 2",
+        "formato": "3D",
+        "idioma": "Subtitulada"
+      },
+      {
+        "dia": "Sábado",
+        "hora": "14:00",
+        "sala": "Sala 1",
+        "formato": "2D",
+        "idioma": "Doblada"
+      },
+      {
+        "dia": "Domingo",
+        "hora": "16:30",
+        "sala": "Sala 3",
+        "formato": "2D",
+        "idioma": "Doblada"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "titulo": "Cars",
+    "imagen": "img/cars.jpeg",
+    "genero": "Animación, comedia, aventura, familia",
+    "duracion": "116 min",
+    "clasificacion": "G",
+    "sinopsis": "El arrogante y ambicioso auto de carreras novato, Rayo McQueen, se encuentra en camino a California para competir por la prestigiosa Copa Pistón. Sin embargo, tras perderse accidentalmente en la legendaria e histórica Ruta 66, termina varado en el olvidado pueblo de Radiator Springs. Allí, al ser obligado a reparar los daños que causó en el pueblo, conocerá a un peculiar grupo de residentes locales—como el oxidado camión Mate, la elegante Sally y el misterioso Doc Hudson—quienes le enseñarán que hay cosas mucho más importantes en la vida que la fama, los trofeos y los patrocinadores",
+    "funciones": [
+      {
+        "dia": "Lunes",
+        "hora": "15:00",
+        "sala": "Sala 1",
+        "formato": "2D",
+        "idioma": "Doblada"
+      },
+      {
+        "dia": "Lunes",
+        "hora": "18:30",
+        "sala": "Sala 1",
+        "formato": "2D",
+        "idioma": "Subtitulada"
+      },
+      {
+        "dia": "Martes",
+        "hora": "16:00",
+        "sala": "Sala 2",
+        "formato": "3D",
+        "idioma": "Doblada"
+      },
+      {
+        "dia": "Miércoles",
+        "hora": "19:00",
+        "sala": "Sala 1",
+        "formato": "2D",
+        "idioma": "Subtitulada"
+      },
+      {
+        "dia": "Jueves",
+        "hora": "17:00",
+        "sala": "Sala 3",
+        "formato": "2D",
+        "idioma": "Doblada"
+      },
+      {
+        "dia": "Viernes",
+        "hora": "20:00",
+        "sala": "Sala 2",
+        "formato": "3D",
+        "idioma": "Subtitulada"
+      },
+      {
+        "dia": "Sábado",
+        "hora": "14:00",
+        "sala": "Sala 1",
+        "formato": "2D",
+        "idioma": "Doblada"
+      },
+      {
+        "dia": "Domingo",
+        "hora": "16:30",
+        "sala": "Sala 3",
+        "formato": "2D",
+        "idioma": "Doblada"
+      }
+    ]
+  }
+]

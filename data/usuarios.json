@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "nombres": "Juleidy Mayte",
+    "apellidos": "Briones Delgado",
+    "correo": "jbriones6751@utm.edu.ec",
+    "telefono": "0987654321",
+    "ciudad": "Portoviejo",
+    "sal": "23baf38333406f6d183335c3677be959",
+    "hash": "a50dbf21342188bfd887229755406056fe955a9676a8eee3641081aeacd5626efaeed7bb6fd8984144501f060cad1c3927255cacea2b3d6b29069342448e2129"
+  },
+  {
+    "id": 2,
+    "nombres": "Juleidy Mayte",
+    "apellidos": "Briones Delgado",
+    "correo": "kenethperez@utm.edu.ec",
+    "telefono": "0987654321",
+    "ciudad": "Portoviejo",
+    "sal": "40078b45e26d5e0cd07adaa6542daa73",
+    "hash": "3f036bdb41a8192747749f3c8b99834234113c137576c3934a67d697bac936d02e211fce85f7357c7c990c624ec0132104ed7292f444d23eed59828a43dd2912"
+  },
+  {
+    "id": 3,
+    "nombres": "Alam",
+    "apellidos": "Ponce",
+    "correo": "aponce6789@utm.edu.ec",
+    "telefono": "0987654321",
+    "ciudad": "Portoviejo",
+    "sal": "4068f949ab43c07b500d9a2e2885e062",
+    "hash": "50c10b711902cf373086479fd56f9816ed06848aeb7f1604079320fad23c34dbb324dcb48d7c886faf7dfe6e4ba8451411fd052376a4b80e3fb114b8be32ef8d"
+  }
+]

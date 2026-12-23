@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "nombre": "Canguil",
+    "descripcion": "Canguil recién hecho.",
+    "imagen": "img/Canguil.jpeg",
+    "tamanos": [
+      {
+        "nombre": "Pequeño",
+        "precio": 2.0
+      },
+      {
+        "nombre": "Mediano",
+        "precio": 3.0
+      },
+      {
+        "nombre": "Grande",
+        "precio": 4.0
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "nombre": "Cola",
+    "descripcion": "Bebida fría.",
+    "imagen": "img/Cola.jpeg",
+    "tamanos": [
+      {
+        "nombre": "Pequeño",
+        "precio": 1.5
+      },
+      {
+        "nombre": "Mediano",
+        "precio": 2.0
+      },
+      {
+        "nombre": "Grande",
+        "precio": 2.5
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "nombre": "Galleta",
+    "descripcion": "Galleta de chocolate.",
+    "imagen": "img/konito.jpeg",
+    "tamanos": [
+      {
+        "nombre": "Único",
+        "precio": 1.5
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "nombre": "Hot dog",
+    "descripcion": "Hot dog con salchicha y salsas.",
+    "imagen": "img/hotdog.jpeg",
+    "tamanos": [
+      {
+        "nombre": "Único",
+        "precio": 2.5
+      }
+    ]
+  }
+]

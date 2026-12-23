@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carrito - Cine</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>PortoCinex</h1>
+    <nav aria-label="Menú principal">
+      <ul>
+        <li><a href="cartelera.html">Cartelera</a></li>
+        <li><a href="comida.html">Comida</a></li>
+        <li><a href="carrito.html" aria-current="page">Carrito</a></li>
+        <li><a href="registro.html">Registro de usuario</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <h2>Tu carrito</h2>
+    <p>Revisa tu pedido, cambia las cantidades o elimina productos.</p>
+
+    <p id="mensaje-carrito" aria-live="polite"></p>
+
+    <p id="carrito-vacio" hidden>Tu carrito está vacío. <a href="comida.html">Agregar productos</a></p>
+
+    <div id="contenido-carrito" hidden>
+      <div class="tabla-scroll">
+        <table id="tabla-carrito">
+          <caption>Productos del pedido</caption>
+          <thead>
+            <tr>
+              <th scope="col">Producto</th>
+              <th scope="col">Tamaño</th>
+              <th scope="col">Precio</th>
+              <th scope="col">Cantidad</th>
+              <th scope="col">Subtotal</th>
+              <th scope="col">Acciones</th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <p id="total-carrito">Total: $0.00</p>
+    </div>
+
+    <form id="form-editar" novalidate hidden>
+      <h3 id="titulo-editar">Editar cantidad</h3>
+
+      <label for="cantidad">Cantidad (de 1 a 10):</label>
+      <input type="number" id="cantidad" name="cantidad" min="1" max="10" step="1" aria-describedby="error-cantidad">
+      <span id="error-cantidad" class="error"></span>
+
+      <button type="submit">Guardar cambios</button>
+      <button type="button" id="btn-cancelar" class="btn-secundario">Cancelar</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>Integrantes: Juleidy Briones, Kenneth Perez</p>
+    <p>Proyecto de fin de ciclo - Desarrollo basado en plataformas</p>
+  </footer>
+
+  <script src="js/carrito.js"></script>
+</body>
+
+</html>

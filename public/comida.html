@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Comida - Cine</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>PortoCinex</h1>
+    <nav aria-label="Menú principal">
+      <ul>
+        <li><a href="cartelera.html">Cartelera</a></li>
+        <li><a href="comida.html" aria-current="page">Comida</a></li>
+        <li><a href="carrito.html">Carrito</a></li>
+        <li><a href="registro.html">Registro de usuario</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <h2>Comida del cine</h2>
+    <p>Elige tus productos y agrégalos al carrito. <a href="carrito.html">Ver mi carrito</a></p>
+
+    <p id="mensaje-comida" aria-live="polite"></p>
+
+    <ul class="productos" id="lista-productos"></ul>
+  </main>
+
+  <footer>
+    <p>Integrantes: Juleidy Briones, Kenneth Perez</p>
+    <p>Proyecto de fin de ciclo - Desarrollo basado en plataformas</p>
+  </footer>
+
+  <script src="js/comida.js"></script>
+</body>
+
+</html>

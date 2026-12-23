@@ -1,0 +1,10 @@
+[
+  {
+    "id": 2,
+    "productoId": 1,
+    "producto": "Canguil",
+    "tamano": "Mediano",
+    "precio": 3,
+    "cantidad": 1
+  }
+]
